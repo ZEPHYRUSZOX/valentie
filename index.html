@@ -79,7 +79,7 @@
 <div class="popup" id="popup">
   <div class="card">
     <h2>Saanchu 💕<br>Will you be my Valentine?</h2>
-    <p>(Saying no ain't allowed mommy 😌)</p>
+    <p>(Saying no ain't allowed 😌)</p>
 
     <div class="choices">
       <button class="yes" onclick="yes()">YES DADDY 😍</button>
@@ -101,6 +101,16 @@
 
   function yes() {
     document.body.innerHTML = `
+      <!-- Hidden YouTube Player -->
+      <iframe
+        width="0"
+        height="0"
+        src="https://www.youtube.com/embed/GxldQ9eX2wo?autoplay=1&loop=1&playlist=GxldQ9eX2wo"
+        frameborder="0"
+        allow="autoplay"
+        allowfullscreen>
+      </iframe>
+
       <div style="
         height:100vh;
         display:flex;
@@ -121,6 +131,8 @@
         <p style="font-size:1.4rem; line-height:1.6;">
           Saanchu said YES 🥹✨  
           <br>Ab officially meri Valentine 💕  
+          <br><br>
+          🎶 <em>Until I Found You</em>  
           <br><br>
           📅 <strong>Valentine’s Date:</strong> 14 Feb  
           <br><br>
